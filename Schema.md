@@ -22,3 +22,15 @@
 | updated_at  | datetime  | not null                       |
 
 ## Answers
+| column name | data type | details                                |
+|-------------|-----------|----------------------------------------|
+| id          | bigint    | not null, indexed, primary key, unique |
+| poster_id   | bigint    | not null, indexed, foreign key         |
+| question_id | bigint    | not null, indexed, foreign key         |
+| body        | text      | not null                               |
+
+##Votes
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| voter_id    | bigint    | not null, indexed, foreign key |
+| voted_id    | bigint    | not null, indexed, foreign key |
