@@ -27,3 +27,5 @@
 
 7. Profiles(2/12, 1 day)
 * Each user will have a unique profile, displaying their questions and answers
+
+8. Production README (2/13, 1 day)
