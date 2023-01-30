@@ -11,6 +11,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+* `has_many questions`
+* `has_many answers`
+
 ## `questions`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -20,6 +23,10 @@
 | `body`        | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* `poster_id` references `users`
+* `belongs_to poster`
+* `has_many answers`
 
 ## `answers`
 | column name | data type | details                                |
@@ -31,8 +38,16 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+* `poster_id` references `users`
+* `belongs_to poster`
+* `question_id` references `questions`
+* `belongs_to questions` 
 ## `votes`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `voter_id`    | bigint    | not null, indexed, foreign key |
 | `voted_id`   | bigint    | not null, indexed, foreign key |
+* `voter_id` references `users`
+* `voted_id` references `questions`
+* `belongs_to voter`
+* `belongs_to voted`
