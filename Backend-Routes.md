@@ -1,8 +1,10 @@
-#Backend Routes
-##HTML
+# Backend Routes
+## HTML
+
 `GET - StaticPagesController#root`
 
-##API Endpoints
+## API Endpoints
+
 `users`
 `GET api/users` - Returns a list of users
 `POST /api/users` - Creates a new accoutn
