@@ -7,27 +7,27 @@
        1: {
           id: 1,
           title: "fix my code",
-          poster_id: 4,
+          posterId: 4,
           body: "my code broke pls help"
         },
         2: {
             id: 2,
             title: "help",
-            poster_id: 8,
+            posterId: 8,
             body: "help me write my sample state!!!!"
         }
       },
       answers: {
         1: {
             id: 1,
-            poster_id: 8,
-            question_id: 1,
+            posterId: 8,
+            questionId: 1,
             body: "please stop flooding this forum with nonsense"
         },
         2: {
             id: 2,
-            poster_id: 4,
-            question_id: 2,
+            posterId: 4,
+            questionId: 2,
             body: "ever hear of bluebird?"
         }
       },
@@ -43,6 +43,15 @@
             email: "joseph.g.bergmann@gmail.com"
         }
       }
-    }
+    },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
+    errors: {
+        login: ["Incorrect username/password combination"],
+        questionForm: ["Question title/body can't be blank"],
+    },
+    session: { currentUserId: 8}
   }
 ```
