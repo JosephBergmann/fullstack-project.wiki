@@ -26,7 +26,4 @@ This app is a clone of StackOverflow, a website that allows programmers to ask q
 * Each question/answer's score will be displayed to the left of it
 * If a question or answer scores too low it will be hidden
 
-7. Profiles(2/12, 1 day)
-* Each user will have a unique profile, displaying their questions and answers
-
 8. Production README (2/13, 1 day)
