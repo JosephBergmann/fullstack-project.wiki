@@ -14,3 +14,9 @@
    * `QuestionShow`
 * `/questions/:questionId/edit`
    * `QuestionForm`
+* `/answers/new`
+   * `AnswerForm`
+* `/answers/:answerId`
+   * `AnswerShow`
+* `/answers/:answerId/edit`
+   * `AnswerForm`
