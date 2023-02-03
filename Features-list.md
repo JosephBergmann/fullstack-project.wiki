@@ -1,4 +1,5 @@
 # Feature list
+This app is a clone of StackOverflow, a website that allows programmers to ask questions and receive helpful answers.
 
 1. Hosting (2-3-2023)
 
